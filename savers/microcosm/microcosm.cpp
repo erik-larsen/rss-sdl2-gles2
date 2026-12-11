@@ -36,6 +36,7 @@
 //#include <iostream>
 #include <vector>
 #include <math.h>
+#include <pthread.h>
 
 #include <GL/gl.h>
 #include <GL/glu.h>
